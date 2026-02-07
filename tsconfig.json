@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    // Define el sistema de módulos a utilizar (CommonJS es el estándar para Node.js)
+    "module": "commonjs",
+    // Genera archivos de declaración .d.ts para cada archivo TypeScript
+    "declaration": true,
+    // Elimina todos los comentarios del código compilado
+    "removeComments": true,
+    // Habilita la emisión de metadatos para decoradores
+    "emitDecoratorMetadata": true,
+    // Habilita el uso de decoradores en el código
+    "experimentalDecorators": true,
+    // Permite importar módulos sin necesidad de usar 'default'
+    "allowSyntheticDefaultImports": true,
+    // Especifica la versión de JavaScript a la que se compilará el código
+    "target": "ES2023",
+    // Genera archivos source map para facilitar la depuración
+    "sourceMap": true,
+    // Directorio donde se guardarán los archivos compilados
+    "outDir": "./dist",
+    // Directorio base para resolver rutas relativas
+    "baseUrl": "./",
+    // Habilita la compilación incremental para mejorar el rendimiento
+    "incremental": true,
+    // Evita la verificación de tipos en archivos .d.ts
+    "skipLibCheck": true,
+    // Habilita comprobaciones estrictas de null y undefined
+    "strictNullChecks": true,
+    // Asegura que las referencias a archivos sean sensibles a mayúsculas/minúsculas
+    "forceConsistentCasingInFileNames": true,
+    // Deshabilita la comprobación de tipos implícitos 'any'
+    "noImplicitAny": false,
+    // Deshabilita comprobaciones estrictas en bind, call y apply
+    "strictBindCallApply": false,
+    // Deshabilita la comprobación de casos no manejados en switch
+    "noFallthroughCasesInSwitch": false,
+    // Configura alias para importaciones, facilitando la organización del código
+    "paths": {
+      "@webapp/*": ["src/app/webapp/*"],
+            "@backoffice/*": ["src/app/backoffice/*"],
+            "@Webapp/*": ["src/context/webapp/*"],
+            "@Backoffice/*": ["src/context/backoffice/*"],
+            "@Shared/*": ["src/context/shared/*"]
+        }
+  }
+}

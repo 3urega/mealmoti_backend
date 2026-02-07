@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo circular -->
+  <circle cx="60" cy="60" r="55" fill="#ED2024"/>
+  
+  <!-- Letra E estilizada -->
+  <path d="M40 30 L80 30 L80 40 L50 40 L50 55 L75 55 L75 65 L50 65 L50 80 L80 80 L80 90 L40 90 Z" 
+        fill="white"/>
+  
+  <!-- Punto decorativo -->
+  <circle cx="60" cy="60" r="5" fill="white"/>
+</svg> 
